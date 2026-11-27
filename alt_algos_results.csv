@@ -1,0 +1,4 @@
+method,pooled_exact_acc,fold_mean,fold_std
+dtw1nn,17.5,17.5,3.2
+svm,17.9,18.0,2.5
+logreg,17.6,17.7,4.1
